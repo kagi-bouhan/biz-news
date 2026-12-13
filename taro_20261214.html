@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="愛知県中心のネットワークセキュリティ／PCサポート「株式会社たろう」がお届けする週刊セキュリティ情報（2026年12月14日号）。脅威動向・制度・イベント・補助金をまとめています。">
+<title>株式会社たろう ウィークリー・セキュリティ情報</title>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "株式会社たろう", "url": "https://news.kagi.work/", "description": "愛知県を中心に活動する、中小企業・個人向けのネットワークセキュリティ／IT・パソコンサポート会社。ネットセキュリティやパソコン全般の相談に最高のフットワークで対応し、『パソコンで困った』を電話一本ですぐ解決する“解決やさん”。ウイルス・ランサムウェア対策、ネットワーク設定、トラブル復旧、機器導入をワンストップで支援する。", "areaServed": [{"@type": "State", "name": "愛知県"}, {"@type": "City", "name": "名古屋市"}], "knowsAbout": ["ネットワークセキュリティ", "ランサムウェア対策", "ウイルス対策", "パソコン修理", "IT相談", "ネットワーク構築", "データ復旧・バックアップ", "サポート詐欺対策"], "address": {"@type": "PostalAddress", "addressRegion": "愛知県", "addressCountry": "JP"}}
+</script>
+<style>
+:root{ --navy:#0e6e8a; --navy2:#1596b4; --brass:#f39c12; --brass-dk:#c87f0a; --ink:#20262c; --muted:#6b7580; --line:#e4e7ea; --tint:#eef1f4; --link:#375a7a; --memo-bg:#eaf5f8; --memo-bd:#0e6e8a; --strong-bg:#fdf3e0; --strong-bd:#f39c12; }
+*{box-sizing:border-box;}
+body{margin:0; color:var(--ink); background:#f4f6f8; font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;}
+.wrap{max-width:820px; margin:0 auto; background:#fff;}
+header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%); color:#fff; padding:34px 32px 30px;}
+header .title{display:flex; align-items:center; gap:14px; margin:0; font-size:31px; font-weight:800; letter-spacing:.02em;}
+header .title .ico{font-size:34px; line-height:1;}
+header .sub{margin:12px 0 0; font-size:15px; color:#e3e8ee; font-weight:400;}
+header .sub .date{color:#fff; font-weight:600;}
+main{padding:28px 32px 8px;}
+.section-h{display:flex; align-items:baseline; gap:12px; border-left:5px solid var(--navy); padding-left:12px; margin:30px 0 14px;}
+.section-h .ico{font-size:22px;}
+.section-h h2{margin:0; font-size:21px; font-weight:800; color:var(--navy);}
+.section-h .note{font-size:13px; color:var(--muted);}
+.section-h.key{border-left-color:var(--brass);}
+.section-h.key h2{color:var(--brass-dk);}
+.section-h.key .badge{font-size:11px; font-weight:800; color:#fff; background:var(--brass); border-radius:5px; padding:2px 8px; margin-left:2px;}
+details{border:1px solid var(--line); border-radius:12px; background:#fff; margin:0 0 14px; overflow:hidden; box-shadow:0 1px 2px rgba(15,43,70,.04);}
+details[open]{background:var(--tint);}
+summary{list-style:none; cursor:pointer; padding:16px 18px; display:flex; align-items:flex-start; gap:10px; font-size:16.5px; font-weight:700; color:var(--ink);}
+summary::-webkit-details-marker{display:none;}
+summary .toggle{margin-left:auto; color:var(--brass-dk); font-size:22px; font-weight:700; line-height:1; flex:none;}
+summary .ttl{flex:1 1 auto; min-width:0;}
+details[open] summary .toggle::after{content:"\2013";}
+details:not([open]) summary .toggle::after{content:"+";}
+.tag{display:inline-block; font-size:12px; font-weight:700; color:var(--navy2); background:#e6eaee; border-radius:6px; padding:3px 9px; margin-left:6px; vertical-align:2px; flex:none;}
+.body{padding:2px 18px 18px; border-top:1px dashed var(--line); margin-top:-2px;}
+.body p{margin:12px 0 8px; font-size:15px;}
+.src{font-size:13.5px;}
+.src a{color:var(--link); text-decoration:none; border-bottom:1px solid rgba(55,90,122,.35);}
+.term{font-size:13px; color:var(--muted); background:#f2f5f8; border-radius:6px; padding:8px 12px; margin:10px 0 0;}
+.term b{color:var(--navy2);}
+.strong{background:var(--strong-bg); border-left:5px solid var(--strong-bd); border-radius:8px; padding:16px 18px; margin:8px 0 6px;}
+.strong h3{margin:0 0 6px; font-size:16px; color:var(--brass-dk);}
+.strong p{margin:0; font-size:15px;}
+.memo{background:var(--memo-bg); border-left:5px solid var(--memo-bd); border-radius:8px; padding:16px 18px; margin:8px 0 6px;}
+.memo h3{margin:0 0 6px; font-size:16px; color:var(--memo-bd);}
+.memo p{margin:0; font-size:15px;}
+footer{margin-top:26px; padding:18px 32px 26px; border-top:1px solid var(--line); font-size:12.5px; color:var(--muted); text-align:center;}
+a{color:var(--link);}
+@media print{ body{background:#fff;} .wrap{max-width:none;} details{break-inside:avoid; box-shadow:none;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1 class="title"><span class="ico">🛡️</span>株式会社たろう ウィークリー・セキュリティ情報</h1>
+<p class="sub"><span class="date">2026年12月14日（月）</span> ｜ ネットワークセキュリティ・パソコンサポート 週刊まとめ</p>
+</header>
+<main>
+<div class="section-h"><span class="ico">🗞️</span><h2>業界ニュース</h2><span class="note">中部・全国</span></div>
+
+<details open="">
+<summary><span class="ttl"><b>Windows 12月月例更新</b>：脆弱性1,329件、Exchange Serverは修正パッチなし</span><span class="tag">動向</span><span class="toggle"></span></summary>
+<div class="body">
+<p>Microsoftは12月8日（米国時間）、Windowsの月例セキュリティ更新を公開した。窓の杜によると、採番されたCVEは1,329件で3か月連続の1,000件超、深刻度が最高の「緊急」は107件である。悪用が確認されたExchange Serverの脆弱性（CVE-2026-145693）には修正パッチがなく、緩和策のみが案内されている。</p>
+<p>社内でExchange Serverを運用している会社は、緩和策が適用されているかを早めに確認したい。一般のパソコンは、Windows Updateを後回しにせず、年内のうちに適用しておくのが無難である。</p>
+<p class="src">出典: <a href="https://forest.watch.impress.co.jp/docs/news/2163041.html" target="_blank" rel="noopener">窓の杜「Microsoft、2026年最後のWindows Update 1,329件の脆弱性、緊急は107件」（2026年12月9日）</a></p>
+</div>
+</details>
+
+<details>
+<summary><span class="ttl"><b>Windows 11の12月更新</b>：Bluetoothハンズフリー通話に不具合</span><span class="tag">動向</span><span class="toggle"></span></summary>
+<div class="body">
+<p>Microsoftは12月9日（米国時間）、Windows 11の12月更新（KB5135566）を適用した一部の環境で、Bluetoothのハンズフリー通話が使えなくなる問題を「確認済み」とした。対象は24H2、25H2、26H2で、ペアリングはできても通話機能が使えず、「スマートフォン連携」アプリの通話タブにも影響する。修正は今後のWindows Updateで提供される予定で、同アプリ側の更新も近く行われるとされる。</p>
+<p>ヘッドセットやスマートフォン連携で通話を使う事務所では、更新後に「通話できない」という相談が出やすい。メッセージや通知など他の機能は通常どおり使える見込みなので、慌てず修正を待ちつつ、困ったときは早めに専門家へ相談するのがよい。</p>
+<p class="src">出典: <a href="https://forest.watch.impress.co.jp/docs/news/2163852.html" target="_blank" rel="noopener">窓の杜「Windows 11の12月セキュリティパッチでBluetoothハンズフリー通話に不具合」（2026年12月11日）</a></p>
+</div>
+</details>
+
+<div class="section-h key"><span class="ico">⚠️</span><h2>制度・法改正ウォッチ</h2><span class="badge">重点</span><span class="note">要チェック</span></div>
+
+<details open="">
+<summary><span class="ttl"><b>IIS緊急パッチ</b>：悪用確認、定例外の更新を公開</span><span class="tag">安全</span><span class="toggle"></span></summary>
+<div class="body">
+<p>Microsoftは12月10日（米国時間）、Webサーバー機能「IIS」の脆弱性CVE-2026-105519について、定例外の更新プログラムを公開した。深刻度は最高の「緊急」で、すでに悪用も確認されている。適用を完了するにはOSの再起動が必要である。</p>
+<p>影響を受けやすいのは、IISでWebアプリを公開しているサーバーである。社内の業務システムや自社サイトをWindows Serverで動かしている会社は、インターネットに公開している側のサーバーから、更新と再起動を済ませたい。</p>
+<p class="src">出典: <a href="https://forest.watch.impress.co.jp/docs/news/2163868.html" target="_blank" rel="noopener">窓の杜「Microsoft、Webサーバー IISの緊急パッチを公開 すでに脆弱性を悪用した攻撃も」（2026年12月11日）</a></p>
+</div>
+</details>
+
+<details>
+<summary><span class="ttl"><b>年末年始の情報セキュリティ注意喚起</b>：今年度版は確認できず（要確認）</span><span class="tag">安全</span><span class="toggle"></span></summary>
+<div class="body">
+<p>今週の調査では、IPAの2026年度の年末年始向け注意喚起は確認できなかった（要確認）。前年度は2025年12月16日に公開されており、個人、組織の利用者、組織の管理者に分けて休暇前後の対策を示していた。</p>
+<p>長期休暇は管理者が不在になりやすく、いつもと違う状況になりがちだとIPAは夏休み版でも述べている。休暇前の更新と連絡体制の確認は今年も済ませておきたい。最新版の公開はIPAの公式ページで確認してほしい。</p>
+<p class="src">出典: <a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20251216.html" target="_blank" rel="noopener">IPA「2025年度 年末年始における情報セキュリティに関する注意喚起」（2025年12月16日、前年度版）</a> ／ <a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20260730.html" target="_blank" rel="noopener">IPA 夏休み期間の注意喚起（2026年7月30日）</a></p>
+</div>
+</details>
+
+<div class="section-h"><span class="ico">🎪</span><h2>展示会・イベント情報</h2><span class="note">要事前登録</span></div>
+
+<details open="">
+<summary><span class="ttl"><b>中小企業デジタル活用支援セミナーVol.3</b>：2027年1月21日、名古屋で無料開催</span><span class="tag">展示会</span><span class="toggle"></span></summary>
+<div class="body">
+<p>名古屋産業振興公社が2027年1月21日（木）14時30分から、ウインクあいち13階で開く無料セミナーである。定員は会場30名、オンライン50名で、申込期限は1月19日（火）。IoT機器を狙う攻撃の動向のほか、NOTICE、JCSTAR、サイバーセキュリティお助け隊サービスなどの支援制度を紹介する。展示会ではなくセミナーである点に注意したい。</p>
+<p>ルーターやWebカメラの管理不足は、自社だけでなく取引先への被害にもつながる。専任の担当者がいない会社でも今日から実践できる対策を学べる機会で、愛知県内の事業者に向く。</p>
+<p class="src">出典: <a href="https://j-net21.smrj.go.jp/snavi2/articles/197281" target="_blank" rel="noopener">J-Net21 セミナー・イベント「中小企業デジタル活用支援セミナーVol.3」（掲載日2026年12月1日、実施機関：名古屋産業振興公社）</a></p>
+</div>
+</details>
+
+<div class="section-h"><span class="ico">💰</span><h2>お客様が使える補助金・助成金</h2><span class="note">自治体ごとに異なります</span></div>
+
+<details open="">
+<summary><span class="ttl"><b>【続報】デジタル化・AI導入補助金2026</b>：第6次の採択率46.8%、最終締切は2027年1月7日</span><span class="tag">続報</span><span class="toggle"></span></summary>
+<div class="body">
+<p>事務局は交付申請の最終締切を2027年1月7日（木）17時と公表している。創業手帳によると、第6次の結果は申請5,126者、採択2,398者で、採択率は46.8%であった（12月11日掲載）。スマートレジ類型とPOSレジ類型は2027年1月から受付が始まり、この締切の対象外である。</p>
+<p>採択率は半分に届かず、締切直前は申請システムの混雑も予想される。セキュリティ対策の導入などを考える事業者は、年内に見積もりと事業計画を固めておきたい。対象の枠や要件は公式の公募要領で要確認である。</p>
+<p class="src">出典: <a href="https://sogyotecho.jp/news/20261102digital-ai/" target="_blank" rel="noopener">創業手帳「デジタル化・AI導入補助金2026 交付申請最終締切日は2027年1月7日」（2026年11月2日）</a> ／ <a href="https://sogyotecho.jp/news/20261211digital-ai/" target="_blank" rel="noopener">創業手帳「デジタル化・AI導入補助金2026 第6次の採択結果を公表 5,126者申請・2,398者採択、採択率46.8%」（2026年12月11日）</a></p>
+</div>
+</details>
+
+<div class="strong">
+<h3>💡 株式会社たろうの強み視点</h3><p>株式会社たろうは、愛知県を中心にネットワークセキュリティとPCサポートを手がけ、「パソコンで困った」を電話一本ですぐ解決する「解決やさん」である。今週のように、Windowsの更新後に通話ができない、サーバーの緊急パッチを当てたいといった相談は、すぐ動ける人に頼めるかどうかで安心感が大きく変わる。</p><p>当社の強みは最高のフットワークである。更新の適用、設定の確認、機器の見直しまで、小さな困りごとのうちに素早く対応し、年末年始を前に不安を残さないよう支える。お気軽にご相談ください。</p></div>
+
+<div class="memo">
+<h3>📝 今週のひとことメモ</h3><p>今週はWindowsの月例更新に続いて、IISの緊急パッチやBluetooth通話の不具合が重なり、更新の週になった。年内に更新を済ませ、休暇中の連絡体制も確認しておくと安心である。デジタル化・AI導入補助金は2027年1月7日が最終締切なので、検討中の方は早めの準備をおすすめしたい。</p></div>
+</main>
+<footer>
+株式会社たろう ウィークリー・セキュリティ情報 ｜ 週刊 業界情報ダイジェスト<br>
+※他社記事・写真は転載せず、要点を要約し出典リンクで掲載しています。各情報は出典元をご確認ください。
+</footer>
+</div>
+</body>
+</html>
